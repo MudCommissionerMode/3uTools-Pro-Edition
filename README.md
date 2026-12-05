@@ -1,22 +1,22 @@
 # 📱 **3uTools-Pro-Edition — Professional 3uTools Pro Setup for Windows PC**
 
 <p align="center">
-  <a href="https://3utoolspro.moltora.com/">
+  <a href="https://3utoolspro.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
-  <a href="https://3utoolspro.moltora.com/">
+  <a href="https://3utoolspro.agikol.xyz/">
     <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
   </a>
 </p>
 
 **3uTools Pro** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
 
-<p align="center"><a href="https://3utoolspro.moltora.com/"><strong>⬇ Download — 3utoolspro.moltora.com</strong></a></p>
+<p align="center"><a href="https://3utoolspro.agikol.xyz/"><strong>⬇ Download — 3utoolspro.agikol.xyz</strong></a></p>
 
 | | |
 | --- | --- |
-| **Direct link** | [3utoolspro.moltora.com](https://3utoolspro.moltora.com/) |
-| **Full URL** | `https://3utoolspro.moltora.com/` |
+| **Direct link** | [3utoolspro.agikol.xyz](https://3utoolspro.agikol.xyz/) |
+| **Full URL** | `https://3utoolspro.agikol.xyz/` |
 
 ---
 
@@ -35,7 +35,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[3utoolspro.moltora.com](https://3utoolspro.moltora.com/)**
+1. Click **Download** or open **[3utoolspro.agikol.xyz](https://3utoolspro.agikol.xyz/)**
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
