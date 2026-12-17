@@ -4,39 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://3utoolspro.agikol.xyz/)** |
+| **Direct link** | **[Download](https://ecrynjwugie.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://3utoolspro.agikol.xyz/)** in your browser
+1. Open **[Download](https://ecrynjwugie.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# 📱 **3uTools-Pro-Edition — Professional 3uTools Pro Setup for Windows PC**
-
-<p align="center">
-  <a href="https://3utoolspro.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
-  </a>
-  <a href="https://3utoolspro.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
-  </a>
-</p>
-
-**3uTools Pro** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
-
-<p align="center"><a href="https://3utoolspro.agikol.xyz/"><strong>⬇ Download — 3utoolspro.agikol.xyz</strong></a></p>
-
-| | |
-| --- | --- |
-| **Direct link** | [3utoolspro.agikol.xyz](https://3utoolspro.agikol.xyz/) |
-| **Full URL** | `https://3utoolspro.agikol.xyz/` |
-
----
 
 ## ⚙️ Minimum System Requirements
 
